@@ -1,14 +1,10 @@
 # HarikaBhaviri_AI_For_Business_Portfolio
 Applied AI for Business Learning Portfolio – Hands-On Projects
 
-Applied AI Solutions for Business and Technology<br>
-Your Name<br>
-Reflection section<br>
+
 # Applied AI Solutions for Business and Technology<br>
 **Harika Bhaviri**<br>
-
-
-Reflection
+Reflection<br>
 
 Throughout the CIS 5523: Applied AI Solutions for Business and Technology course, I gained valuable knowledge about Artificial Intelligence, Machine Learning, and their applications in real-world business and technology environments.
 
@@ -43,7 +39,7 @@ I used Generative AI as a learning and development assistant throughout these pr
 
 
 
-Projects Completed in This Course
+Projects Completed in This Course <br>
 
 # Project 1 – Chapter 1: Machine Learning Review
 Introduction to machine learning concepts, algorithms, and practical applications.
@@ -69,6 +65,6 @@ Applying NLP techniques, including text preprocessing, tokenization, Bag-of-Word
 Link to the Project Notebooks:<br>
 https://drive.google.com/drive/folders/1UvJoWYe8nb7hLIzxUniioMw6WvdRrCSJ?usp=drive_link
 
-Conclusion
+Conclusion:
 
 This portfolio represents my learning journey in Applied Artificial Intelligence and demonstrates my hands-on experience with machine learning, deep learning, and natural language processing. I look forward to applying these technologies to solve real-world business and data engineering challenges.
